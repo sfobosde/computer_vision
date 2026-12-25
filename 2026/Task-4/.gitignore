@@ -1,0 +1,11 @@
+vendor/
+__pycache__/
+data/city/*.avi
+work/
+night.py
+results/night/
+results/tram/
+data/city/leftImage.yml
+results/*/angles.jpg
+results/*/ruler.jpg
+results/*/summary.json

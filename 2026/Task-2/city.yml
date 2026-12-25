@@ -1,0 +1,27 @@
+%YAML:1.0
+---
+width: 464
+height: 848
+K: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 781.68964018874544, 0., 240.01868701006867, 0.,
+       766.59362606863976, 428.43714945805522, 0., 0., 1. ]
+D: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ 0.12123573331194046, 0., 0.0034286424526367336,
+       0.0014661198259354848, 0. ]
+camera_height: 1.5
+pitch_down: 4.
+way_width: 1.6000000000000001
+way_start: 1.
+way_length: 18.
+shift_x: 0.
+shift_y: 5.
+shift_z: 2.9500000000000002
+radius: 0.53000000000000003
+half_height: 0.65000000000000002
+degrees_per_second: 180.

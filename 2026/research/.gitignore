@@ -1,0 +1,8 @@
+*.[mM][pP]4
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+/tools/label-env/
+/tools/yolo-env/
+__pycache__/
+*.cache

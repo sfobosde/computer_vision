@@ -6,3 +6,4 @@
 /tools/yolo-env/
 __pycache__/
 *.cache
+/article/dataset.zip

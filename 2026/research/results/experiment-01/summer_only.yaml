@@ -1,0 +1,8 @@
+{
+  "path": "C:/Users/Григорий/Documents/ChatGPT/1 term/Компьютерное зрение/computer_vision/2026/research/results/experiment-01",
+  "train": "images/summer_only",
+  "val": "images/summer_only",
+  "names": [
+    "car"
+  ]
+}

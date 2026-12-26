@@ -1,0 +1,185 @@
+﻿frame,boxes,class1,pct1,class2,pct2,class3,pct3
+0,49,apple,95.92,orange,2.04,dining table,2.04
+1,56,apple,94.64,orange,3.57,dining table,1.79
+2,42,apple,95.24,dining table,2.38,orange,2.38
+3,44,apple,95.45,dining table,2.27,orange,2.27
+4,47,apple,95.74,dining table,4.26,,
+5,48,apple,97.92,dining table,2.08,,
+6,50,apple,98.0,dining table,2.0,,
+7,53,apple,96.23,dining table,3.77,,
+8,52,apple,96.15,dining table,3.85,,
+9,50,apple,98.0,dining table,2.0,,
+10,51,apple,94.12,dining table,1.96,orange,1.96
+11,59,apple,91.53,banana,5.08,dining table,1.69
+12,57,apple,92.98,dining table,1.75,banana,1.75
+13,60,apple,93.33,bowl,3.33,dining table,1.67
+14,57,apple,94.74,bowl,3.51,dining table,1.75
+15,56,apple,96.43,dining table,1.79,bowl,1.79
+16,50,apple,94.0,bowl,4.0,dining table,2.0
+17,48,apple,95.83,dining table,2.08,bowl,2.08
+18,46,apple,95.65,dining table,2.17,bowl,2.17
+19,47,apple,95.74,dining table,2.13,bowl,2.13
+20,48,apple,93.75,bowl,4.17,dining table,2.08
+21,44,apple,93.18,dining table,4.55,bowl,2.27
+22,41,apple,97.56,dining table,2.44,,
+23,41,apple,97.56,dining table,2.44,,
+24,46,apple,97.83,dining table,2.17,,
+25,45,apple,95.56,dining table,2.22,bowl,2.22
+26,45,apple,100.0,,,,
+27,46,apple,100.0,,,,
+28,44,apple,97.73,dining table,2.27,,
+29,42,apple,100.0,,,,
+30,44,apple,100.0,,,,
+31,49,apple,97.96,dining table,2.04,,
+32,47,apple,97.87,dining table,2.13,,
+33,49,apple,97.96,dining table,2.04,,
+34,48,apple,97.92,dining table,2.08,,
+35,49,apple,97.96,dining table,2.04,,
+36,48,apple,97.92,dining table,2.08,,
+37,49,apple,97.96,dining table,2.04,,
+38,47,apple,97.87,dining table,2.13,,
+39,49,apple,95.92,dining table,2.04,bowl,2.04
+40,46,apple,93.48,dining table,2.17,bowl,2.17
+41,50,apple,96.0,dining table,2.0,banana,2.0
+42,51,apple,94.12,banana,1.96,dining table,1.96
+43,54,apple,96.3,banana,1.85,dining table,1.85
+44,48,apple,97.92,dining table,2.08,,
+45,45,apple,95.56,orange,2.22,dining table,2.22
+46,43,apple,100.0,,,,
+47,48,apple,100.0,,,,
+48,48,apple,100.0,,,,
+49,46,apple,100.0,,,,
+50,46,apple,100.0,,,,
+51,45,apple,100.0,,,,
+52,48,apple,100.0,,,,
+53,49,apple,97.96,banana,2.04,,
+54,47,apple,93.62,orange,4.26,banana,2.13
+55,47,apple,97.87,orange,2.13,,
+56,49,apple,95.92,orange,4.08,,
+57,49,apple,97.96,orange,2.04,,
+58,51,apple,94.12,orange,5.88,,
+59,47,apple,97.87,orange,2.13,,
+60,47,apple,97.87,orange,2.13,,
+61,46,apple,97.83,orange,2.17,,
+62,47,apple,95.74,banana,2.13,orange,2.13
+63,47,apple,97.87,orange,2.13,,
+64,50,apple,98.0,orange,2.0,,
+65,50,apple,96.0,banana,2.0,orange,2.0
+66,47,apple,97.87,orange,2.13,,
+67,47,apple,97.87,orange,2.13,,
+68,49,apple,97.96,orange,2.04,,
+69,49,apple,97.96,orange,2.04,,
+70,42,apple,97.62,orange,2.38,,
+71,49,apple,93.88,banana,4.08,orange,2.04
+72,46,apple,93.48,banana,2.17,bowl,2.17
+73,44,apple,97.73,bowl,2.27,,
+74,42,apple,100.0,,,,
+75,44,apple,97.73,bowl,2.27,,
+76,45,apple,97.78,orange,2.22,,
+77,47,apple,97.87,bowl,2.13,,
+78,54,apple,92.59,bowl,7.41,,
+79,50,apple,94.0,bowl,4.0,orange,2.0
+80,54,apple,90.74,bowl,5.56,orange,1.85
+81,45,apple,93.33,orange,2.22,bowl,2.22
+82,46,apple,97.83,bowl,2.17,,
+83,44,apple,97.73,bowl,2.27,,
+84,44,apple,100.0,,,,
+85,47,apple,100.0,,,,
+86,44,apple,100.0,,,,
+87,45,apple,100.0,,,,
+88,44,apple,100.0,,,,
+89,46,apple,93.48,banana,4.35,bowl,2.17
+90,46,apple,93.48,banana,4.35,bowl,2.17
+91,45,apple,93.33,bowl,4.44,banana,2.22
+92,46,apple,93.48,bowl,4.35,banana,2.17
+93,45,apple,95.56,bowl,2.22,banana,2.22
+94,45,apple,95.56,banana,2.22,bowl,2.22
+95,45,apple,95.56,banana,2.22,bowl,2.22
+96,46,apple,97.83,bowl,2.17,,
+97,45,apple,95.56,bowl,2.22,orange,2.22
+98,46,apple,93.48,bowl,2.17,orange,2.17
+99,44,apple,95.45,orange,2.27,bowl,2.27
+100,48,apple,95.83,bowl,2.08,orange,2.08
+101,46,apple,95.65,bowl,2.17,orange,2.17
+102,46,apple,97.83,orange,2.17,,
+103,46,apple,97.83,orange,2.17,,
+104,44,apple,100.0,,,,
+105,44,apple,97.73,bowl,2.27,,
+106,43,apple,97.67,orange,2.33,,
+107,42,apple,97.62,orange,2.38,,
+108,42,apple,97.62,orange,2.38,,
+109,43,apple,95.35,orange,2.33,bowl,2.33
+110,43,apple,95.35,orange,2.33,bowl,2.33
+111,47,apple,93.62,orange,4.26,bowl,2.13
+112,46,apple,93.48,orange,4.35,bowl,2.17
+113,46,apple,97.83,bowl,2.17,,
+114,45,apple,95.56,orange,2.22,bowl,2.22
+115,44,apple,97.73,bowl,2.27,,
+116,43,apple,97.67,bowl,2.33,,
+117,41,apple,100.0,,,,
+118,41,apple,100.0,,,,
+119,39,apple,97.44,bowl,2.56,,
+120,38,apple,97.37,bowl,2.63,,
+121,35,apple,97.14,bowl,2.86,,
+122,38,apple,97.37,bowl,2.63,,
+123,40,apple,97.5,dining table,2.5,,
+124,48,apple,93.75,bowl,4.17,orange,2.08
+125,39,apple,100.0,,,,
+126,45,apple,97.78,bowl,2.22,,
+127,45,apple,97.78,bowl,2.22,,
+128,40,apple,100.0,,,,
+129,40,apple,100.0,,,,
+130,45,apple,100.0,,,,
+131,45,apple,100.0,,,,
+132,48,apple,95.83,bowl,2.08,cup,2.08
+133,49,apple,95.92,cup,2.04,bowl,2.04
+134,52,apple,98.08,orange,1.92,,
+135,47,apple,95.74,banana,2.13,orange,2.13
+136,52,apple,96.15,banana,1.92,orange,1.92
+137,46,apple,97.83,banana,2.17,,
+138,45,apple,97.78,banana,2.22,,
+139,49,apple,95.92,banana,2.04,orange,2.04
+140,47,apple,97.87,banana,2.13,,
+141,43,apple,95.35,banana,2.33,broccoli,2.33
+142,42,apple,97.62,banana,2.38,,
+143,43,apple,100.0,,,,
+144,42,apple,100.0,,,,
+145,47,apple,97.87,banana,2.13,,
+146,45,apple,97.78,banana,2.22,,
+147,47,apple,95.74,banana,2.13,orange,2.13
+148,47,apple,97.87,banana,2.13,,
+149,51,apple,98.04,banana,1.96,,
+150,45,apple,97.78,banana,2.22,,
+151,44,apple,100.0,,,,
+152,47,apple,100.0,,,,
+153,50,apple,98.0,banana,2.0,,
+154,50,apple,96.0,banana,2.0,dining table,2.0
+155,49,apple,95.92,banana,2.04,dining table,2.04
+156,48,apple,95.83,banana,2.08,dining table,2.08
+157,51,apple,94.12,dining table,3.92,banana,1.96
+158,50,apple,92.0,orange,4.0,banana,2.0
+159,47,apple,93.62,dining table,4.26,banana,2.13
+160,51,apple,94.12,dining table,3.92,banana,1.96
+161,53,apple,94.34,dining table,3.77,banana,1.89
+162,53,apple,96.23,dining table,3.77,,
+163,52,apple,96.15,dining table,3.85,,
+164,52,apple,98.08,dining table,1.92,,
+165,51,apple,98.04,dining table,1.96,,
+166,51,apple,96.08,dining table,3.92,,
+167,52,apple,96.15,dining table,3.85,,
+168,49,apple,97.96,dining table,2.04,,
+169,55,apple,96.36,dining table,3.64,,
+170,56,apple,98.21,orange,1.79,,
+171,53,apple,98.11,dining table,1.89,,
+172,55,apple,96.36,orange,1.82,dining table,1.82
+173,61,apple,98.36,orange,1.64,,
+174,58,apple,98.28,orange,1.72,,
+175,59,apple,96.61,orange,1.69,dining table,1.69
+176,58,apple,96.55,orange,1.72,banana,1.72
+177,61,apple,96.72,orange,1.64,dining table,1.64
+178,59,apple,96.61,orange,1.69,dining table,1.69
+179,59,apple,94.92,orange,3.39,dining table,1.69
+180,62,apple,96.77,dining table,1.61,orange,1.61
+181,62,apple,93.55,orange,4.84,dining table,1.61
+182,58,apple,94.83,orange,3.45,dining table,1.72
+183,59,apple,94.92,orange,3.39,dining table,1.69

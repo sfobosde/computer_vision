@@ -1,0 +1,8 @@
+﻿class,mean_pct,frames_top3,frames_first,frames_total
+apple,96.84,184,184,184
+dining table,0.89,68,0,184
+orange,0.87,63,0,184
+bowl,0.79,53,0,184
+banana,0.57,42,0,184
+broccoli,0.02,1,0,184
+cup,0.02,2,0,184

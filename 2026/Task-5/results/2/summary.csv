@@ -1,0 +1,18 @@
+﻿class,mean_pct,frames_top3,frames_first,frames_total
+apple,85.98,169,169,169
+banana,5.02,42,0,169
+person,3.32,88,0,169
+orange,1.99,103,0,169
+sink,1.07,20,0,169
+bowl,0.48,5,0,169
+refrigerator,0.47,15,0,169
+kite,0.41,16,0,169
+dining table,0.41,1,0,169
+car,0.29,12,0,169
+bottle,0.2,7,0,169
+carrot,0.15,1,0,169
+sports ball,0.07,0,0,169
+bird,0.05,0,0,169
+toothbrush,0.04,0,0,169
+spoon,0.02,0,0,169
+stop sign,0.01,0,0,169
